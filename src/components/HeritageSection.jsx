@@ -13,7 +13,7 @@ export default function HeritageSection() {
         <WhatsAppButton message={MESSAGES.destination("Cape Coast & Elmina")}>Plan a Heritage Journey</WhatsAppButton>
       </Reveal>
       <Reveal className="heritage-photos">
-        {HERITAGE.map((h) => <Figure key={h.src} photo={h} />)}
+        {HERITAGE.map((h, i) => <Figure key={h.src} photo={h} gallery={HERITAGE} index={i} />)}
       </Reveal>
     </div></section>
   );

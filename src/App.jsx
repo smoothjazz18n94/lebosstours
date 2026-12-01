@@ -12,11 +12,12 @@ import Gallery from "./components/Gallery.jsx";
 import Moments from "./components/Moments.jsx";
 import HostSection from "./components/HostSection.jsx";
 import HeritageSection from "./components/HeritageSection.jsx";
+import { LightboxProvider } from "./components/Lightbox.jsx";
 import Footer from "./components/Footer.jsx";
 import WhatsAppButton from "./components/WhatsAppButton.jsx";
 export default function App() {
   return (
-    <>
+    <LightboxProvider>
       <Navbar />
       <main>
         <Hero /><Destinations /><Experiences /><Gallery /><SignatureExperience /><PlanningProcess /><Moments /><HeritageSection />
@@ -24,6 +25,6 @@ export default function App() {
       </main>
       <Footer />
       <WhatsAppButton className="fab" aria-label="Chat with Le Boss Tours on WhatsApp">WhatsApp</WhatsAppButton>
-    </>
+    </LightboxProvider>
   );
 }

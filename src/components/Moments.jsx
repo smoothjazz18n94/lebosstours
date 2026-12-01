@@ -10,8 +10,8 @@ export default function Moments() {
         <p className="lede">Heritage sites, local flavours, and the small details that make a journey feel like yours.</p>
       </Reveal>
       <Reveal className="moments">
-        {MOMENTS.map((m) => (
-          <Figure key={m.src} photo={m} tag={m.tag} caption={m.caption} />
+        {MOMENTS.map((m, i) => (
+          <Figure key={m.src} photo={m} tag={m.tag} caption={m.caption} gallery={MOMENTS} index={i} />
         ))}
       </Reveal>
     </div></section>
